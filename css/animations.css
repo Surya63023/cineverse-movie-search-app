@@ -1,0 +1,81 @@
+/* ==========================================================================
+   CineVerse — Animations
+   ========================================================================== */
+
+@keyframes floatBlob{
+  0%, 100%{ transform: translate(0,0) scale(1); }
+  33%{ transform: translate(30px, -40px) scale(1.08); }
+  66%{ transform: translate(-25px, 25px) scale(0.95); }
+}
+
+@keyframes floatIcon{
+  0%, 100%{ transform: translateY(0) rotate(0deg); }
+  50%{ transform: translateY(-22px) rotate(8deg); }
+}
+
+@keyframes shimmer{
+  0%{ background-position: 100% 0; }
+  100%{ background-position: -100% 0; }
+}
+
+@keyframes shineSweep{
+  from{ transform: translateX(-120%); }
+  to{ transform: translateX(120%); }
+}
+
+@keyframes pulseSoft{
+  0%, 100%{ transform: scale(1); opacity: 1; }
+  50%{ transform: scale(1.08); opacity: 0.85; }
+}
+
+@keyframes spin{
+  to{ transform: rotate(360deg); }
+}
+
+@keyframes scrollCue{
+  0%{ opacity: 1; top: 8px; }
+  100%{ opacity: 0; top: 26px; }
+}
+
+@keyframes liquidBorder{
+  0%{ filter: hue-rotate(0deg); }
+  100%{ filter: hue-rotate(360deg); }
+}
+
+@keyframes fadeUp{
+  from{ opacity: 0; transform: translateY(36px); }
+  to{ opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeLeft{
+  from{ opacity: 0; transform: translateX(-36px); }
+  to{ opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeRight{
+  from{ opacity: 0; transform: translateX(36px); }
+  to{ opacity: 1; transform: translateX(0); }
+}
+@keyframes scaleIn{
+  from{ opacity: 0; transform: scale(0.85); }
+  to{ opacity: 1; transform: scale(1); }
+}
+@keyframes blurIn{
+  from{ opacity: 0; filter: blur(10px); }
+  to{ opacity: 1; filter: blur(0); }
+}
+
+/* ---- Scroll reveal utility classes (toggled via JS/IntersectionObserver) ---- */
+.reveal{ opacity: 0; }
+.reveal.fade-up{ animation: fadeUp var(--t-slow) var(--ease-soft) forwards; }
+.reveal.fade-left{ animation: fadeLeft var(--t-slow) var(--ease-soft) forwards; }
+.reveal.fade-right{ animation: fadeRight var(--t-slow) var(--ease-soft) forwards; }
+.reveal.scale-in{ animation: scaleIn var(--t-slow) var(--ease-soft) forwards; }
+.reveal.blur-in{ animation: blurIn var(--t-slow) var(--ease-soft) forwards; }
+
+@media (prefers-reduced-motion: reduce){
+  *, *::before, *::after{
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

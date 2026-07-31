@@ -1,0 +1,93 @@
+/* ==========================================================================
+   CineVerse — Responsive
+   ========================================================================== */
+
+/* ---- Ultra-wide ---- */
+@media (min-width: 1600px){
+  :root{ --container-w: 1440px; }
+  .movie-grid{ grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+}
+
+/* ---- Laptop / small desktop ---- */
+@media (max-width: 1180px){
+  .main-nav{ display: none; }
+  .hamburger{ display: flex; }
+}
+
+/* ---- Tablet ---- */
+@media (max-width: 900px){
+  .container{ padding: 0 18px; }
+  .footer-grid{ grid-template-columns: 1fr 1fr; }
+  .details-hero-inner{ align-items: center; }
+  .hero{ min-height: 82vh; }
+  .search-panel{ flex-direction: column; gap: 20px; }
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 640px){
+  :root{ --header-h: 66px; }
+  .brand-text{ font-size: 1.05rem; }
+  .hero{ min-height: 78vh; border-radius: 0 0 var(--radius-lg) var(--radius-lg); }
+  .hero-content{ padding-bottom: 60px; }
+  .hero-title{ font-size: clamp(1.9rem, 9vw, 2.6rem); }
+  .hero-overview{ font-size: 0.92rem; -webkit-line-clamp: 3; }
+  .hero-cta{ flex-direction: column; align-items: stretch; }
+  .hero-cta .btn{ justify-content: center; }
+
+  .search-bar{ flex-wrap: wrap; padding: 10px 14px; border-radius: var(--radius-lg); }
+  .search-input{ width: 100%; order: 1; }
+  .search-icon{ order: 0; }
+  .mic-btn, .clear-btn{ order: 2; }
+  .search-submit{ order: 3; width: 100%; justify-content: center; margin-top: 6px; }
+
+  .movie-grid{ grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; }
+  .scroller .movie-card{ min-width: 150px; }
+
+  .movie-card-title{ font-size: 0.86rem; }
+  .movie-card-sub{ font-size: 0.7rem; }
+
+  .section-heading{ font-size: 1.2rem; }
+  .footer-grid{ grid-template-columns: 1fr; gap: 30px; }
+
+  .details-hero{ padding: 20px; }
+  .details-poster{ width: 100px; }
+  .details-body{ padding: 20px; }
+  .stat-grid{ grid-template-columns: repeat(2, 1fr); }
+
+  .modal-panel{ max-height: 94vh; }
+  .modal-overlay{ padding: 10px; }
+}
+
+/* ---- Small / fold devices ---- */
+@media (max-width: 380px){
+  .movie-grid{ grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+  .hero-meta{ font-size: 0.78rem; }
+  .header-actions{ gap: 6px; }
+  .icon-btn{ width: 38px; height: 38px; }
+}
+
+/* ---- Landscape phones ---- */
+@media (max-height: 480px) and (orientation: landscape){
+  .hero{ min-height: 100vh; }
+  .hero-content{ padding-bottom: 30px; }
+  .modal-panel{ max-height: 98vh; }
+}
+
+/* ---- Mobile nav drawer (hamburger open state) ---- */
+@media (max-width: 1180px){
+  .main-nav.mobile-open{
+    display: flex;
+    position: fixed;
+    top: var(--header-h);
+    left: 0; right: 0;
+    flex-direction: column;
+    background: var(--surface-solid);
+    border: 1px solid var(--border);
+    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+    padding: 16px;
+    gap: 4px;
+    box-shadow: var(--shadow-lg);
+    animation: fadeUp var(--t-fast) var(--ease-soft);
+  }
+  .main-nav.mobile-open .nav-link{ text-align: left; width: 100%; }
+}

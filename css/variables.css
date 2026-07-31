@@ -1,0 +1,83 @@
+/* ==========================================================================
+   CineVerse — Design Tokens
+   ========================================================================== */
+
+:root{
+  /* ---- Core palette (dark, default) ---- */
+  --bg: #050816;
+  --bg-secondary: #0F172A;
+  --surface: rgba(255,255,255,0.06);
+  --surface-solid: #10152b;
+  --surface-strong: rgba(255,255,255,0.1);
+  --border: rgba(255,255,255,0.1);
+  --border-strong: rgba(255,255,255,0.18);
+
+  --blue: #2563EB;
+  --purple: #7C3AED;
+  --pink: #EC4899;
+  --success: #22C55E;
+  --warning: #FACC15;
+
+  --text: #FFFFFF;
+  --text-muted: #94A3B8;
+  --text-faint: #64748B;
+
+  --gradient-primary: linear-gradient(135deg, var(--blue), var(--purple));
+  --gradient-accent: linear-gradient(135deg, var(--purple), var(--pink));
+  --gradient-full: linear-gradient(135deg, var(--blue), var(--purple) 55%, var(--pink));
+  --gradient-radial-glow: radial-gradient(circle at 30% 20%, rgba(124,58,237,0.35), transparent 60%);
+
+  /* ---- Elevation ---- */
+  --shadow-sm: 0 2px 10px rgba(0,0,0,0.25);
+  --shadow-md: 0 10px 30px rgba(0,0,0,0.35);
+  --shadow-lg: 0 25px 60px rgba(0,0,0,0.5);
+  --shadow-glow-blue: 0 0 30px rgba(37,99,235,0.35);
+  --shadow-glow-purple: 0 0 30px rgba(124,58,237,0.35);
+  --shadow-glow-pink: 0 0 30px rgba(236,72,153,0.35);
+
+  /* ---- Radius ---- */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+
+  /* ---- Typography ---- */
+  --font-display: 'Poppins', 'Montserrat', sans-serif;
+  --font-heading: 'Montserrat', 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* ---- Motion ---- */
+  --ease: cubic-bezier(.22,.9,.35,1);
+  --ease-soft: cubic-bezier(.4,0,.2,1);
+  --t-fast: 250ms;
+  --t-mid: 350ms;
+  --t-slow: 500ms;
+
+  /* ---- Layout ---- */
+  --container-w: 1280px;
+  --header-h: 76px;
+  --blur: blur(18px);
+  --z-header: 100;
+  --z-modal: 500;
+  --z-toast: 600;
+}
+
+/* ---- Light theme overrides ---- */
+[data-theme="light"]{
+  --bg: #F4F6FB;
+  --bg-secondary: #E7EBF5;
+  --surface: rgba(15,23,42,0.045);
+  --surface-solid: #ffffff;
+  --surface-strong: rgba(15,23,42,0.08);
+  --border: rgba(15,23,42,0.1);
+  --border-strong: rgba(15,23,42,0.18);
+
+  --text: #0B1220;
+  --text-muted: #48546b;
+  --text-faint: #7c8798;
+
+  --shadow-sm: 0 2px 10px rgba(15,23,42,0.08);
+  --shadow-md: 0 10px 30px rgba(15,23,42,0.12);
+  --shadow-lg: 0 25px 60px rgba(15,23,42,0.18);
+}

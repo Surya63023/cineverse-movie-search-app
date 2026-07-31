@@ -1,0 +1,16 @@
+{
+  "name": "CineVerse — Premium Movie Search",
+  "short_name": "CineVerse",
+  "description": "A premium movie discovery app powered by TMDB.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
